@@ -1,0 +1,5 @@
+* text=auto
+*.cmd text eol=crlf
+*.pcap binary
+*.pcapng binary
+*.ico binary

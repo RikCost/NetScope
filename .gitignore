@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.bak
+*.pcap
+*.pcapng
+*.etl
+*.har
+!tests/data/*
